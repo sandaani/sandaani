@@ -8,13 +8,13 @@ I build practical software that solves real-world problems, with a focus on web 
 
 ## Featured project · DraftTrail
 
-DraftTrail is an offline writing prototype for Arabic and English. Writers can compare successive drafts and share a printable revision timeline with a teacher or editor. The report includes the current text and revision statistics while keeping earlier drafts on the writer’s device.
+[DraftTrail](https://github.com/sandaani/DraftTrail) is an offline writing prototype for Arabic and English. Writers can compare successive drafts and share a printable revision timeline with a teacher or editor. The report includes the current text and revision statistics while keeping earlier drafts on the writer’s device.
 
 Built with Rust and WebAssembly, it stores up to 30 snapshots of one document in the browser. No account or cloud service is required. The timeline helps explain revisions and cannot verify authorship.
 
 **Available for a one-time, exclusive sale.** The handover includes the private source code and build instructions. Rights to modify, rebrand and resell would be defined in the transfer agreement. Hosting and ongoing maintenance are excluded.
 
-[Request a demo or ask about DraftTrail](https://github.com/sandaani/sandaani/issues/new?title=DraftTrail%20inquiry). Issues are public, so please keep contact details and offers private.
+[Request a demo or ask about DraftTrail](https://github.com/sandaani/DraftTrail/issues/new?title=DraftTrail%20inquiry). Issues are public, so please keep contact details and offers private.
 
 ## Education
 
